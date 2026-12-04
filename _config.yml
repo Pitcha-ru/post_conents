@@ -1,0 +1,3 @@
+# GitHub Pages: сайт — только dashboard/. Ролики (video/) отдаёт raw.githubusercontent.com,
+# в сайт они не входят: иначе он больше 1 ГБ и выкладка падает.
+exclude: [video, check, README.md]
